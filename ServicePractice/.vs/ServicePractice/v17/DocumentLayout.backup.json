@@ -1,0 +1,126 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\ASUS\\Desktop\\HomeTask\\ServicePractice\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{7801402B-7719-41FE-871E-280D74F08043}|ServicePractice\\ServicePractice.csproj|c:\\users\\asus\\desktop\\hometask\\servicepractice\\servicepractice\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7801402B-7719-41FE-871E-280D74F08043}|ServicePractice\\ServicePractice.csproj|solutionrelative:servicepractice\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7801402B-7719-41FE-871E-280D74F08043}|ServicePractice\\ServicePractice.csproj|c:\\users\\asus\\desktop\\hometask\\servicepractice\\servicepractice\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7801402B-7719-41FE-871E-280D74F08043}|ServicePractice\\ServicePractice.csproj|solutionrelative:servicepractice\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7801402B-7719-41FE-871E-280D74F08043}|ServicePractice\\ServicePractice.csproj|c:\\users\\asus\\desktop\\hometask\\servicepractice\\servicepractice\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7801402B-7719-41FE-871E-280D74F08043}|ServicePractice\\ServicePractice.csproj|solutionrelative:servicepractice\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7801402B-7719-41FE-871E-280D74F08043}|ServicePractice\\ServicePractice.csproj|c:\\users\\asus\\desktop\\hometask\\servicepractice\\servicepractice\\dbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7801402B-7719-41FE-871E-280D74F08043}|ServicePractice\\ServicePractice.csproj|solutionrelative:servicepractice\\dbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 200,
+          "SelectedChildIndex": 8,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c64b9c2-e352-428e-a56d-0ace190b99a6}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e1b7d1f8-9b3c-49b1-8f4f-bfc63a88835d}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{0ad07096-bba9-4900-a651-0598d26f6d24}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "DbContext.cs",
+              "DocumentMoniker": "C:\\Users\\ASUS\\Desktop\\HomeTask\\ServicePractice\\ServicePractice\\DbContext.cs",
+              "RelativeDocumentMoniker": "ServicePractice\\DbContext.cs",
+              "ToolTip": "C:\\Users\\ASUS\\Desktop\\HomeTask\\ServicePractice\\ServicePractice\\DbContext.cs",
+              "RelativeToolTip": "ServicePractice\\DbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T21:37:04.395Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "UserService.cs",
+              "DocumentMoniker": "C:\\Users\\ASUS\\Desktop\\HomeTask\\ServicePractice\\ServicePractice\\UserService.cs",
+              "RelativeDocumentMoniker": "ServicePractice\\UserService.cs",
+              "ToolTip": "C:\\Users\\ASUS\\Desktop\\HomeTask\\ServicePractice\\ServicePractice\\UserService.cs*",
+              "RelativeToolTip": "ServicePractice\\UserService.cs*",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAYwB4AAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T21:32:33.62Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\ASUS\\Desktop\\HomeTask\\ServicePractice\\ServicePractice\\User.cs",
+              "RelativeDocumentMoniker": "ServicePractice\\User.cs",
+              "ToolTip": "C:\\Users\\ASUS\\Desktop\\HomeTask\\ServicePractice\\ServicePractice\\User.cs",
+              "RelativeToolTip": "ServicePractice\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T21:31:48.678Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\ASUS\\Desktop\\HomeTask\\ServicePractice\\ServicePractice\\Program.cs",
+              "RelativeDocumentMoniker": "ServicePractice\\Program.cs",
+              "ToolTip": "C:\\Users\\ASUS\\Desktop\\HomeTask\\ServicePractice\\ServicePractice\\Program.cs",
+              "RelativeToolTip": "ServicePractice\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T21:31:16.717Z",
+              "EditorCaption": ""
+            }
+          ]
+        },
+        {
+          "DockedHeight": 200,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

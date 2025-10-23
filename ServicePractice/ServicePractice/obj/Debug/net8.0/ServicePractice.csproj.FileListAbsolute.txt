@@ -1,0 +1,14 @@
+C:\Users\ASUS\Desktop\HomeTask\ServicePractice\ServicePractice\bin\Debug\net8.0\ServicePractice.exe
+C:\Users\ASUS\Desktop\HomeTask\ServicePractice\ServicePractice\bin\Debug\net8.0\ServicePractice.deps.json
+C:\Users\ASUS\Desktop\HomeTask\ServicePractice\ServicePractice\bin\Debug\net8.0\ServicePractice.runtimeconfig.json
+C:\Users\ASUS\Desktop\HomeTask\ServicePractice\ServicePractice\bin\Debug\net8.0\ServicePractice.dll
+C:\Users\ASUS\Desktop\HomeTask\ServicePractice\ServicePractice\bin\Debug\net8.0\ServicePractice.pdb
+C:\Users\ASUS\Desktop\HomeTask\ServicePractice\ServicePractice\obj\Debug\net8.0\ServicePractice.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ASUS\Desktop\HomeTask\ServicePractice\ServicePractice\obj\Debug\net8.0\ServicePractice.AssemblyInfoInputs.cache
+C:\Users\ASUS\Desktop\HomeTask\ServicePractice\ServicePractice\obj\Debug\net8.0\ServicePractice.AssemblyInfo.cs
+C:\Users\ASUS\Desktop\HomeTask\ServicePractice\ServicePractice\obj\Debug\net8.0\ServicePractice.csproj.CoreCompileInputs.cache
+C:\Users\ASUS\Desktop\HomeTask\ServicePractice\ServicePractice\obj\Debug\net8.0\ServicePractice.dll
+C:\Users\ASUS\Desktop\HomeTask\ServicePractice\ServicePractice\obj\Debug\net8.0\refint\ServicePractice.dll
+C:\Users\ASUS\Desktop\HomeTask\ServicePractice\ServicePractice\obj\Debug\net8.0\ServicePractice.pdb
+C:\Users\ASUS\Desktop\HomeTask\ServicePractice\ServicePractice\obj\Debug\net8.0\ServicePractice.genruntimeconfig.cache
+C:\Users\ASUS\Desktop\HomeTask\ServicePractice\ServicePractice\obj\Debug\net8.0\ref\ServicePractice.dll
